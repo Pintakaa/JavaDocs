@@ -1,2 +1,2 @@
 # JavaDocs
-Documentos de java practicas de programación
+En este repositorio encontraremos los documentos de java de las practicas de programación
